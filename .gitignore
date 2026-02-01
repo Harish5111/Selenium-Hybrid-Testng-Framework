@@ -1,0 +1,40 @@
+############################
+# Maven / build output
+############################
+target/
+out/
+
+############################
+# Test reports
+############################
+test-output/
+reports/
+*.log
+
+############################
+# IDE files (machine-specific)
+############################
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+############################
+# OS junk
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Temporary / backup files
+############################
+*.tmp
+*.bak
+*~
